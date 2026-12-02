@@ -13,4 +13,8 @@ public class CalculMetier {
     public double multiplication(double a, double b) {
         return a * b;
     }
+
+    public int produit(int a, int b){
+        return a*b;
+    }
 }
